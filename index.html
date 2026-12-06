@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unlocked Game Systems - Jogos, consoles e acessórios PlayStation.">
+    <title>Unlocked Game Systems</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-top">
+            <a href="#home" class="logo">
+                <img src="assets/logo.png" alt="Logo" onerror="this.style.display='none'">
+                <span>
+                    UNLOCKED
+                    <small>GAME SYSTEMS</small>
+                </span>
+            </a>
+
+            <div class="search-box">
+                <input type="search" id="searchInput" placeholder="Pesquisar jogos, consoles...">
+                <button id="searchButton" aria-label="Pesquisar">⌕</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="#login" class="login-link">Login</a>
+                <a href="#carrinho" class="cart-link">
+                    🛒
+                    <span id="cartCount">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+            </div>
+        </div>
+
+        <nav class="navigation" id="navigation">
+            <a href="#home">Início</a>
+            <a href="#plataforma/PS5">PS5</a>
+            <a href="#plataforma/PS4">PS4</a>
+            <a href="#plataforma/PS3">PS3</a>
+            <a href="#plataforma/PS2">PS2</a>
+            <a href="#categoria/Controles">Controles</a>
+            <a href="#categoria/Ofertas">Ofertas</a>
+        </nav>
+    </header>
+
+    <main id="app">
+        <section id="home">
+
+            <section class="hero">
+                <div class="hero-content">
+                    <span class="section-label">UNLOCKED GAME SYSTEMS</span>
+
+                    <h1>
+                        Seu próximo nível
+                        <span>começa aqui.</span>
+                    </h1>
+
+                    <p>
+                        Explore o universo PlayStation.
+                        Encontre jogos, consoles, controles e acessórios
+                        para sua próxima jogatina.
+                    </p>
+
+                    <a href="#categoria/Ofertas" class="button button-primary">
+                        Explorar produtos →
+                    </a>
+                </div>
+            </section>
+
+            <section class="intro">
+                <span class="section-label">DESCUBRA O UNIVERSO GAMER</span>
+
+                <h2>
+                    Não é só um jogo.
+                    <span>É a próxima história que você vai viver.</span>
+                </h2>
+
+                <p>
+                    Da nostalgia dos clássicos às novas gerações,
+                    encontre tudo em um só lugar.
+                </p>
+            </section>
+
+            <section class="categories-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">EXPLORE</span>
+                        <h2>Encontre sua plataforma</h2>
+                    </div>
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="#plataforma/PS5" class="category-card">
+                        <div class="category-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKvMQ8kXlHj3j1SV1FcE7lkmx8LwzD-GULvZ3xj2wRLKUmWtqLx0T8xTQ&s=10"
+                                 alt="Pessoa jogando PlayStation 5"
+                                 onerror="this.style.display='none'">
+                        </div>
+
+                        <div class="category-info">
+                            <div>
+                                <h3>Games: PlayStation 5</h3>
+                                <p>+10.5K vendidos</p>
+                            </div>
+                            <span class="category-button">Ver opções →</span>
+                        </div>
+                    </a>
+
+                    <a href="#plataforma/PS4" class="category-card">
+                        <div class="category-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7IiACGMVcnohDWxU9GFF74ER60k59rGeGsOnUbWkAaQ&s=10"
+                                 alt="Pessoa jogando PlayStation 4"
+                                 onerror="this.style.display='none'">
+                        </div>
+
+                        <div class="category-info">
+                            <div>
+                                <h3>Games: PlayStation 4</h3>
+                                <p>+30.2K vendidos</p>
+                            </div>
+                            <span class="category-button">Ver opções →</span>
+                        </div>
+                    </a>
+
+                    <a href="#plataforma/PS3" class="category-card">
+                        <div class="category-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyJIEcuvq0jnX0gybKDoFbrvmjoAsKtEsxH8ugG0gjWw&s=10"
+                                 alt="Pessoa jogando PlayStation 3"
+                                 onerror="this.style.display='none'">
+                        </div>
+
+                        <div class="category-info">
+                            <div>
+                                <h3>Games: PlayStation 3</h3>
+                                <p>+22.8K vendidos</p>
+                            </div>
+                            <span class="category-button">Ver opções →</span>
+                        </div>
+                    </a>
+
+                    <a href="#categoria/Controles" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.pexels.com/photos/7987293/pexels-photo-7987293.jpeg"
+                                 alt="Controles PlayStation"
+                                 onerror="this.style.display='none'">
+                        </div>
+
+                        <div class="category-info">
+                            <div>
+                                <h3>Controles</h3>
+                                <p>+4.6K vendidos</p>
+                            </div>
+                            <span class="category-button">Ver opções →</span>
+                        </div>
+                    </a>
+
+                </div>
+            </section>
+
+            <section class="featured-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">DESTAQUES</span>
+                        <h2>Consoles Desbloqueados</h2>
+                    </div>
+
+                    <a href="#categoria/Ofertas" class="see-all">
+                        Ver todos →
+                    </a>
+                </div>
+
+                <div class="product-grid" id="featuredProducts"></div>
+            </section>
+
+            <section class="bottom-banner">
+                <div>
+                    <span class="section-label">COMPLETE SUA EXPERIÊNCIA</span>
+
+                    <h2>
+                        Seu setup merece
+                        <span>o próximo upgrade.</span>
+                    </h2>
+
+                    <p>
+                        Explore controles e acessórios
+                        para aproveitar cada partida.
+                    </p>
+
+                    <a href="#categoria/Controles" class="button button-light">
+                        Ver acessórios →
+                    </a>
+                </div>
+
+                <div class="banner-decoration"></div>
+            </section>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div>
+                <h3>UNLOCKED GAME SYSTEMS</h3>
+                <p>O seu próximo nível começa aqui.</p>
+            </div>
+
+            <div>
+                <h4>Navegação</h4>
+                <a href="#home">Início</a>
+                <a href="#categoria/Controles">Controles</a>
+                <a href="#categoria/Ofertas">Ofertas</a>
+            </div>
+
+            <div>
+                <h4>Informações</h4>
+                <a href="#sobre">Sobre a loja</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Unlocked Game Systems.
+            Sua próxima aventura começa aqui.
+        </div>
+    </footer>
+
+    <script src="js/dados.js"></script>
+    <script src="js/utilidades.js"></script>
+    <script src="js/estado.js"></script>
+    <script src="js/pagamento.js"></script>
+    <script src="js/paginas.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
